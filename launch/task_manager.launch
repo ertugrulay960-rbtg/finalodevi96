@@ -1,0 +1,7 @@
+<launch>
+  <node pkg="bookstore_robot" type="task_manager.py" name="task_manager" output="screen">
+    <param name="mission_file" value="$(find bookstore_robot)/config/mission.yaml"/>
+  </node>
+
+  <node pkg="bookstore_robot" type="qr_reader.py" name="qr_reader" output="screen"/>
+</launch>

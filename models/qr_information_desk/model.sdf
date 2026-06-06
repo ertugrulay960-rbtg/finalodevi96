@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<sdf version="1.5">
+  <model name="qr_information_desk">
+    <static>true</static>
+    <link name="link">
+      <visual name="visual">
+        <geometry>
+          <box><size>0.5 0.5 0.01</size></box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://qr_information_desk/materials/textures/qr.png</uri>
+            <name>qr_information_desk</name>
+          </script>
+        </material>
+      </visual>
+    </link>
+  </model>
+</sdf>
